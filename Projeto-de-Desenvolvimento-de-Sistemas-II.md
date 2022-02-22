@@ -1,6 +1,3 @@
-# projeto-ds2
-Repositório do projeto de Desenvolvimento de Sistemas II
-
 ## Descrição do projeto
 
 Tema: Agendamento de serviços
