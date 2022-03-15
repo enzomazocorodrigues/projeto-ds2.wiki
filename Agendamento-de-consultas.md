@@ -1,6 +1,6 @@
 ## Descrição do projeto
 
-Tema: Agendamento de consultas
+Aplicação de agendamento de consultas conectando os cliente, os médicos e as secretárias. 
 
 ## Sobre os membros
 
