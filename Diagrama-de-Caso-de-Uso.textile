@@ -1,2 +1,1 @@
-<pre><code>![Diagrama de caso de uso (9)](https://user-images.githubusercontent.com/100203105/161176322-824d523a-dfc4-4d28-9797-9ca40b49cc8f.png)
-</code></pre>
+!https://github.com/enzomazocorodrigues/projeto-ds2/blob/master/Diagrama%20de%20caso%20de%20uso%20(9).png!
