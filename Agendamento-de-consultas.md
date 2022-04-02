@@ -1,6 +1,6 @@
 ## Descrição do projeto
 
-Aplicação de agendamento de consultas conectando os pacientes, médicos e secretárias. 
+O projeto será sobre uma entidade de negócio em um sistema de compra e reserva de pacotes em uma companhia de viagens.
 
 ## Sobre os membros
 
