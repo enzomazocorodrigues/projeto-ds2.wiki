@@ -1,0 +1,1 @@
+![Diagrama de sequencia](https://github.com/enzomazocorodrigues/projeto-ds2/blob/master/diagrama_sequencia.drawio.png?raw=true)
