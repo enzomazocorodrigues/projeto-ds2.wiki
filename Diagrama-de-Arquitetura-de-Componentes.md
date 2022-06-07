@@ -1,0 +1,2 @@
+![](https://github.com/enzomazocorodrigues/projeto-ds2/blob/master/Classe%20UML%20(6).png)
+![](https://github.com/enzomazocorodrigues/projeto-ds2/blob/master/Diagrama%20de%20caso%20de%20uso%20-%20Check-out%20(1).png)
